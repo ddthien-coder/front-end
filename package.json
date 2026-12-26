@@ -22,7 +22,7 @@
   ],
   "license": "Vue license",
   "dependencies": {
-    "axios": "^0.19.0",
+    "axios": "^0.36.0",
     "core-js": "^2.6.5",
     "lodash": "^4.17.19",
     "vee-validate": "^3.3.8",
